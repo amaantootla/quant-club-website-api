@@ -1,0 +1,14 @@
+[
+    {
+        "image": "https://raw.githubusercontent.com/amaantootla/quant-club-website-api/main/assets/vcscreener.svg",
+        "name": "VC Screener",
+        "description": "Benchmark your YCombinator application the same way a VC Partner would. Get actionable feedback. Over 100 applications reviewed.",
+        "link": "https://vcscreener.org/"
+    },
+    {
+        "image": "https://raw.githubusercontent.com/amaantootla/quant-club-website-api/main/assets/finoria.svg",
+        "name": "Finoria",
+        "description": "Day trading made easy. Know exactly when and what stocks to trade.",
+        "link": "https://finoria.org/"
+    }
+]
